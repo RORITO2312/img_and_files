@@ -1,0 +1,25 @@
+name: img_and_files
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Es buena práctica usar un rango más amplio
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0 # Actualizado a una versión más común
+
+flutter:
+  uses-material-design: true
+
+  # La configuración de assets es correcta.
+  # Asegúrate de que la carpeta se llame 'assets' y el archivo 'informacion.txt'
+  assets:
+    - assets/

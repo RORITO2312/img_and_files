@@ -1,0 +1,1 @@
+Este es el contenido de un archivo de texto local cargado en una aplicación Flutter. La carga de assets es una funcionalidad clave para incluir recursos estáticos.
